@@ -1,0 +1,900 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Junior Suite Comfort — Отель и СПА в Набережных Челнах</title>
+<meta name="description" content="Junior Suite Comfort. 35 м², до 3 гостей. Цена от 4 600 ₽ за ночь. Завтрак, Wi-Fi, парковка включены.">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Junior Suite Comfort — Камарумс">
+<meta property="og:description" content="35 м², до 3 гостей. От 4 600 ₽ за ночь. Прямое бронирование с лучшей ценой.">
+<meta property="og:site_name" content="Камарумс">
+<meta property="og:image" content="https://kamarooms.com/assets/images/og-default.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://kamarooms.com/room-junior-suite-comfort.html">
+<link rel="alternate" hreflang="ru" href="https://kamarooms.com/">
+<link rel="icon" href="assets/favicon.ico">
+<link rel="preload" href="assets/fonts/Stolzl-Regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="assets/css/kamarooms-design-system.css">
+<style>
+  /* ── Main site nav ── */
+  .site-nav {
+    border-bottom: 1px solid var(--border);
+    padding: 14px 0;
+    position: sticky;
+    top: 0;
+    background: rgba(250, 250, 247, 0.92);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    z-index: 100;
+  }
+  .nav-inner {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  .nav-brand {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--text);
+    text-decoration: none;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    white-space: nowrap;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .nav-links {
+    display: flex;
+    gap: 2px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .nav-links::-webkit-scrollbar { display: none; }
+  .nav-links a {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 8px 14px;
+    border-radius: 8px;
+    white-space: nowrap;
+    transition: color 0.15s, background 0.15s;
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+  }
+  .nav-links a:hover { color: var(--text); background: var(--card-hover); }
+  .nav-links a.active { color: var(--green-dark); background: var(--green-dim); font-weight: 700; }
+  .nav-cta {
+    background: var(--green);
+    color: white !important;
+    font-weight: 700 !important;
+    border-radius: 8px;
+    padding: 8px 18px;
+  }
+  .nav-cta:hover { background: var(--green-dark); }
+
+  /* ── Mobile nav toggle ── */
+  .nav-toggle {
+    display: none;
+    background: none;
+    border: none;
+    padding: 8px;
+    cursor: pointer;
+    min-height: 44px;
+    min-width: 44px;
+    align-items: center;
+    justify-content: center;
+  }
+  .nav-toggle span {
+    display: block;
+    width: 20px;
+    height: 2px;
+    background: var(--text);
+    margin: 4px 0;
+    transition: transform 0.2s;
+  }
+
+  @media (max-width: 768px) {
+    .nav-toggle { display: flex; }
+    .nav-links {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      background: var(--bg);
+      border-bottom: 1px solid var(--border);
+      flex-direction: column;
+      padding: 8px 20px 16px;
+    }
+    .nav-links.open { display: flex; }
+    .nav-links a { padding: 12px 14px; }
+  }
+
+  /* ── Page sections ── */
+  .page-section {
+    padding: 56px 0;
+  }
+  .page-section + .page-section {
+    border-top: 1px solid var(--border);
+  }
+
+  /* ── Hero ── */
+  .hero {
+    padding: 64px 0 48px;
+  }
+  .hero h1 {
+    font-size: 44px;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 16px;
+    max-width: 640px;
+  }
+  .hero .subtitle {
+    font-size: 18px;
+    color: var(--text-secondary);
+    max-width: 520px;
+    line-height: 1.6;
+    margin-bottom: 32px;
+  }
+
+  /* ── Page headers ── */
+  .page-header {
+    padding: 56px 0 40px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 40px;
+  }
+  .page-header .tag {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--green-dark);
+    margin-bottom: 8px;
+  }
+  .page-header h1 {
+    font-size: 36px;
+    font-weight: 800;
+    line-height: 1.15;
+    margin-bottom: 12px;
+  }
+  .page-header .subtitle {
+    color: var(--text-secondary);
+    font-size: 16px;
+    max-width: 600px;
+    line-height: 1.6;
+  }
+
+  /* ── Sticky booking bar (mobile) ── */
+  .booking-bar {
+    display: none;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: var(--bg-charcoal);
+    color: white;
+    padding: 12px 20px;
+    z-index: 200;
+    box-shadow: 0 -4px 20px rgba(0,0,0,0.15);
+  }
+  .booking-bar-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1120px;
+    margin: 0 auto;
+    gap: 12px;
+  }
+  .booking-bar .price-hint {
+    font-size: 13px;
+    color: var(--text-muted-dark);
+  }
+  .booking-bar .price-hint strong {
+    color: white;
+    font-size: 18px;
+    font-weight: 800;
+  }
+
+  @media (max-width: 768px) {
+    .booking-bar { display: block; }
+    body { padding-bottom: 72px; }
+    .hero h1 { font-size: 32px; }
+    .page-header h1 { font-size: 28px; }
+  }
+
+  /* ── Social proof strip ── */
+  .social-proof {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 24px 0;
+  }
+  .proof-item {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+  }
+  .proof-item .score {
+    font-size: 28px;
+    font-weight: 800;
+  }
+  .proof-item .platform {
+    font-size: 13px;
+    color: var(--text-muted);
+    font-weight: 500;
+  }
+
+  /* ── Room preview cards ── */
+  .room-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+    margin: 32px 0;
+  }
+  .room-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    overflow: hidden;
+    transition: transform 0.15s, box-shadow 0.2s;
+    text-decoration: none;
+    color: var(--text);
+  }
+  .room-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 32px rgba(30, 29, 27, 0.1);
+  }
+  .room-card-image {
+    width: 100%;
+    height: 200px;
+    background: var(--bg-warm);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-muted);
+    font-size: 13px;
+  }
+  .room-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .room-card-body {
+    padding: 20px;
+  }
+  .room-card-body h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+  .room-card-body .room-meta {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 12px;
+  }
+  .room-card-body .room-price {
+    font-size: 18px;
+    font-weight: 800;
+  }
+  .room-card-body .room-price span {
+    font-size: 13px;
+    font-weight: 400;
+    color: var(--text-muted);
+  }
+
+  /* ── Feature grid ── */
+  .feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    margin: 32px 0;
+  }
+  .feature-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px 24px;
+    text-align: center;
+  }
+  .feature-card .icon {
+    font-size: 32px;
+    margin-bottom: 12px;
+  }
+  .feature-card h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+  .feature-card p {
+    font-size: 14px;
+    color: var(--text-secondary);
+    line-height: 1.5;
+  }
+
+  /* ── Narrative content ── */
+  .narrative { max-width: 680px; }
+  .narrative h2 {
+    font-size: 24px;
+    font-weight: 800;
+    margin: 40px 0 16px;
+  }
+  .narrative p {
+    font-size: 16px;
+    margin-bottom: 16px;
+    line-height: 1.75;
+    color: var(--text-secondary);
+  }
+
+  /* ── Tables ── */
+  .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+  }
+  .data-table th, .data-table td {
+    padding: 14px 16px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+  }
+  .data-table th {
+    color: var(--text-muted);
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+  }
+
+  /* ── Contact info ── */
+  .contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    margin: 32px 0;
+  }
+  .contact-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px;
+  }
+  .contact-card .label {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+  }
+  .contact-card .value {
+    font-size: 18px;
+    font-weight: 700;
+  }
+  .contact-card .value a {
+    color: var(--green-dark);
+    text-decoration: none;
+  }
+  .contact-card .value a:hover { text-decoration: underline; }
+
+  /* ── Guarantee badge ── */
+  .guarantee {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background: var(--green-dim);
+    border: 1px solid rgba(79, 210, 21, 0.2);
+    border-radius: 16px;
+    padding: 20px 24px;
+    margin: 24px 0;
+  }
+  .guarantee .icon { font-size: 28px; flex-shrink: 0; }
+  .guarantee h3 {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--green-dark);
+    margin-bottom: 2px;
+  }
+  .guarantee p {
+    font-size: 13px;
+    color: var(--text-secondary);
+    line-height: 1.5;
+  }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HotelRoom",
+  "name": "Junior Suite Comfort",
+  "description": "Просторный номер с кухонным уголком. Подходит для семей и долгих командировок.",
+  "occupancy": {
+    "@type": "QuantitativeValue",
+    "maxValue": 3
+  },
+  "bed": {
+    "@type": "BedDetails",
+    "typeOfBed": "Двуспальная кровать",
+    "numberOfBeds": 1
+  },
+  "floorSize": {
+    "@type": "QuantitativeValue",
+    "value": 35,
+    "unitCode": "MTK"
+  },
+  "offers": {
+    "@type": "Offer",
+    "priceCurrency": "RUB",
+    "price": "4600",
+    "priceValidUntil": "2026-12-31",
+    "availability": "https://schema.org/InStock",
+    "url": "https://kamarooms.com/room-junior-suite-comfort.html"
+  },
+  "containedInPlace": {
+    "@type": "Hotel",
+    "name": "Камарумс",
+    "url": "https://kamarooms.com",
+    "starRating": {
+      "@type": "Rating",
+      "ratingValue": "4"
+    }
+  }
+}
+</script>
+
+
+<style>
+  .room-hero-image {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: var(--bg-warm);
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-muted);
+    font-size: 14px;
+    margin-bottom: 40px;
+  }
+  .room-hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 16px;
+  }
+
+  .room-details-grid {
+    display: grid;
+    grid-template-columns: 1fr 380px;
+    gap: 40px;
+    align-items: start;
+  }
+  @media (max-width: 768px) {
+    .room-details-grid {
+      grid-template-columns: 1fr;
+      gap: 32px;
+    }
+  }
+
+  .room-info h2 {
+    font-size: 22px;
+    font-weight: 800;
+    margin-bottom: 16px;
+  }
+  .room-info p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: var(--text-secondary);
+    margin-bottom: 16px;
+  }
+
+  .room-specs {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--border);
+  }
+  .room-spec {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-secondary);
+  }
+  .room-spec strong {
+    color: var(--text);
+  }
+
+  .amenity-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .amenity-list li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 0;
+    font-size: 14px;
+    color: var(--text-secondary);
+    border-bottom: 1px solid var(--border);
+  }
+  .amenity-list li:last-child {
+    border-bottom: none;
+  }
+  .amenity-check {
+    color: var(--green);
+    font-weight: 700;
+    font-size: 16px;
+    flex-shrink: 0;
+    width: 20px;
+    text-align: center;
+  }
+
+  .pricing-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 32px 28px;
+    position: sticky;
+    top: 80px;
+  }
+  .pricing-card .price-main {
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 4px;
+  }
+  .pricing-card .price-sub {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 24px;
+  }
+  .pricing-card .included-list {
+    list-style: none;
+    margin: 0 0 24px 0;
+    padding: 0;
+  }
+  .pricing-card .included-list li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 0;
+    font-size: 14px;
+    color: var(--text-secondary);
+  }
+  .pricing-card .included-list li .amenity-check {
+    color: var(--green-dark);
+  }
+
+  .room-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 32px 0;
+    border-top: 1px solid var(--border);
+    margin-top: 40px;
+  }
+  .room-nav a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--green-dark);
+    text-decoration: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    transition: background 0.15s;
+  }
+  .room-nav a:hover {
+    background: var(--green-dim);
+  }
+  .room-nav .nav-label {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--text-muted);
+  }
+</style>
+
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand">КАМАРУМС</a>
+    <button class="nav-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links">
+      <a href="index.html" >Главная</a>
+      <a href="rooms.html" class="active">Номера</a>
+      <a href="spa.html" >SPA</a>
+      <a href="restaurant.html" >Ресторан</a>
+      <a href="conference.html" >Конференции</a>
+      <a href="story.html" >О нас</a>
+      <a href="contact.html" >Контакты</a>
+      <a href="https://open.kamarooms.com" target="_blank" >/open</a>
+      <a href="#booking" class="nav-cta">Забронировать</a>
+    </div>
+  </div>
+</nav>
+
+
+<!-- ── Page header ── -->
+<div class="page-header">
+  <div class="container">
+    <div class="tag">Джуниор Сюит Комфорт</div>
+    <h1>Junior Suite Comfort</h1>
+    <p class="subtitle">
+      35 м² · от 4 600 ₽ до 8 300 ₽ за ночь
+    </p>
+  </div>
+</div>
+
+<!-- ── Photo gallery ── -->
+<section class="page-section">
+  <div class="container-wide">
+    <div class="room-hero-image">
+      <!-- Photos will be added from hotel media library -->
+      Фото Junior Suite Comfort
+    </div>
+  </div>
+</section>
+
+<!-- ── Room details grid ── -->
+<section class="page-section">
+  <div class="container-wide">
+    <div class="room-details-grid">
+
+      <!-- Left column: info -->
+      <div class="room-info">
+        <!-- Specs row -->
+        <div class="room-specs">
+          <div class="room-spec">
+            <strong>35 м²</strong> площадь
+          </div>
+          <div class="room-spec">
+            <strong>Двуспальная кровать</strong>
+          </div>
+          <div class="room-spec">
+            до <strong>3</strong> гостей
+          </div>
+        </div>
+
+        <!-- Description -->
+        
+        <h2>О номере</h2>
+        <p>Просторный номер с кухонным уголком. Подходит для семей и долгих командировок.</p>
+        
+
+        <!-- Amenities list -->
+        
+        <h2>Удобства</h2>
+        <ul class="amenity-list">
+          
+          <li>
+            <span class="amenity-check">✓</span>
+            Wi-Fi
+          </li>
+          
+          <li>
+            <span class="amenity-check">✓</span>
+            LCD ТВ
+          </li>
+          
+          <li>
+            <span class="amenity-check">✓</span>
+            Кондиционер
+          </li>
+          
+          <li>
+            <span class="amenity-check">✓</span>
+            Мини-бар
+          </li>
+          
+          <li>
+            <span class="amenity-check">✓</span>
+            Сейф
+          </li>
+          
+          <li>
+            <span class="amenity-check">✓</span>
+            Фен
+          </li>
+          
+          <li>
+            <span class="amenity-check">✓</span>
+            Кухонный уголок
+          </li>
+          
+        </ul>
+        
+      </div>
+
+      <!-- Right column: pricing card -->
+      <div class="pricing-card">
+        <div class="price-main">от 4 600 ₽</div>
+        <div class="price-sub">за ночь</div>
+
+        <ul class="included-list">
+          <li>
+            <span class="amenity-check">✓</span>
+            Завтрак включён
+          </li>
+          <li>
+            <span class="amenity-check">✓</span>
+            Бесплатный Wi-Fi
+          </li>
+          <li>
+            <span class="amenity-check">✓</span>
+            Бесплатная парковка
+          </li>
+          <li>
+            <span class="amenity-check">✓</span>
+            Скидка 10% в SPA List
+          </li>
+        </ul>
+
+        <a href="https://kamarooms.com/#booking" class="btn btn-primary" style="width: 100%;">Забронировать</a>
+        <p style="text-align: center; font-size: 12px; color: var(--text-muted); margin-top: 12px;">
+          Или позвоните: <a href="tel:+78552922229" style="color: var(--green-dark); font-weight: 500;">+7 (8552) 92-22-29</a>
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── Amenity feature cards ── -->
+
+<section class="page-section">
+  <div class="container-wide">
+    <h2 style="font-size: 24px; font-weight: 800; margin-bottom: 24px;">Всё, что есть в номере</h2>
+    <div class="feature-grid">
+      
+      <div class="feature-card">
+        <div class="icon">✓</div>
+        <h3>Wi-Fi</h3>
+      </div>
+      
+      <div class="feature-card">
+        <div class="icon">✓</div>
+        <h3>LCD ТВ</h3>
+      </div>
+      
+      <div class="feature-card">
+        <div class="icon">✓</div>
+        <h3>Кондиционер</h3>
+      </div>
+      
+      <div class="feature-card">
+        <div class="icon">✓</div>
+        <h3>Мини-бар</h3>
+      </div>
+      
+      <div class="feature-card">
+        <div class="icon">✓</div>
+        <h3>Сейф</h3>
+      </div>
+      
+      <div class="feature-card">
+        <div class="icon">✓</div>
+        <h3>Фен</h3>
+      </div>
+      
+      <div class="feature-card">
+        <div class="icon">✓</div>
+        <h3>Кухонный уголок</h3>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+
+<!-- ── Best rate guarantee ── -->
+<section class="page-section">
+  <div class="container">
+    <div class="guarantee">
+      <div class="icon">✓</div>
+      <div>
+        <h3>Лучшая цена при прямом бронировании</h3>
+        <p>
+          Бронируйте напрямую на kamarooms.com.
+          Если найдёте дешевле на другом сайте, мы дадим скидку 5% от их цены.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Prev / Next navigation ── -->
+<div class="container">
+  <nav class="room-nav">
+    
+    <a href="room-junior-suite.html">
+      <span aria-hidden="true">&larr;</span>
+      <div>
+        <div class="nav-label">Назад</div>
+        Джуниор Сюит
+      </div>
+    </a>
+    
+
+    <a href="rooms.html" style="color: var(--text-muted);">Все номера</a>
+
+    
+    <a href="room-lux.html" style="text-align: right;">
+      <div>
+        <div class="nav-label">Далее</div>
+        Люкс
+      </div>
+      <span aria-hidden="true">&rarr;</span>
+    </a>
+    
+  </nav>
+</div>
+
+
+<footer>
+  <div class="container-wide">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 32px; text-align: left; margin-bottom: 32px;">
+      <div>
+        <p style="font-weight: 700; color: var(--text); margin-bottom: 8px;">КАМАРУМС</p>
+        <p>4-звёздочный отель и СПА</p>
+        <p>Набережные Челны, Татарстан</p>
+      </div>
+      <div>
+        <p style="font-weight: 700; color: var(--text); margin-bottom: 8px;">Контакты</p>
+        <p><a href="tel:+78552922229">+7 (8552) 92-22-29</a></p>
+        <p><a href="mailto:info@kamarooms.com">info@kamarooms.com</a></p>
+      </div>
+      <div>
+        <p style="font-weight: 700; color: var(--text); margin-bottom: 8px;">Ссылки</p>
+        <p><a href="https://open.kamarooms.com">/open: Открытый отель</a></p>
+        <p><a href="privacy.html">Политика конфиденциальности</a></p>
+      </div>
+    </div>
+    <div style="border-top: 1px solid var(--border); padding-top: 24px;">
+      <p>Московский проспект, д.159, Набережные Челны, Татарстан, 423800</p>
+      <p style="margin-top: 8px;">ООО «Пульс» ИНН 1650356495</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Sticky booking bar (mobile) -->
+<div class="booking-bar">
+  <div class="booking-bar-inner">
+    <div class="price-hint">от <strong>3 400 ₽</strong> / ночь</div>
+    <a href="#booking" class="btn btn-primary" style="padding: 10px 24px; font-size: 14px;">Забронировать</a>
+  </div>
+</div>
+
+<script>
+// Mobile nav toggle
+document.addEventListener('click', function(e) {
+  var nav = document.querySelector('.nav-links');
+  var toggle = document.querySelector('.nav-toggle');
+  if (nav && toggle && !nav.contains(e.target) && !toggle.contains(e.target)) {
+    nav.classList.remove('open');
+  }
+});
+</script>
+
+</body>
+</html>
